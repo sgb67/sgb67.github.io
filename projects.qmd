@@ -42,7 +42,7 @@ The engineering of proteins with enhanced native functions or entirely novel act
 ::: {.project-card}
 ### Sanger Machine Learning Bookclub
 
-I co-founded and currently lead the [Sanger Machine Learning Boocklub](https://brazen-sherbet-4ef.notion.site/ML-bookclub-Sanger-20e711a8a64c80eda9e6c52788a7f5cb){.underline} (SMLB), a community of nearly 100 people that brings together "BioML" enthusiasts across the Wellcome Sanger Institute and the European Bioinformatics Institute (EMBL-EBI). At the SMLB we aim to focus on the theory of Machine Learning methods that are advancing biological and biotechnological research. It was created to share knowledge, resources and research in an engaging way, and to bring curious scientists together. We run weekly sessions in one of the following forms: workshops, study sessions, Journal Club-style sessions and research talks. A record of all sessions is kept at the official [SMLB Notion site](https://brazen-sherbet-4ef.notion.site/ML-bookclub-Sanger-20e711a8a64c80eda9e6c52788a7f5cb){.underline}.
+I co-founded and currently lead the [Sanger Machine Learning Boocklub](https://brazen-sherbet-4ef.notion.site/ML-bookclub-Sanger-20e711a8a64c80eda9e6c52788a7f5cb){.underline} (SMLB), a community of more than 100 people that brings together "BioML" enthusiasts across the Wellcome Sanger Institute and the European Bioinformatics Institute (EMBL-EBI). At the SMLB we aim to focus on the theory of Machine Learning methods that are advancing biological and biotechnological research. It was created to share knowledge, resources and research in an engaging way, and to bring curious scientists together. We run weekly sessions in one of the following forms: workshops, study sessions, Journal Club-style sessions and research talks. A record of all sessions is kept at the official [SMLB Notion site](https://brazen-sherbet-4ef.notion.site/ML-bookclub-Sanger-20e711a8a64c80eda9e6c52788a7f5cb){.underline}. It currently runs monthly in a hybrid format.
 
 **Dates** *04/2025 - Present*
 
@@ -72,9 +72,9 @@ For one of my rotations in the PhD programme, I was part of a larger genome engi
 ::: {.project-card}
 ### AI-readiness standards for space biology
 
-I am part of an international intiative led by scientists from the European Space Agency (ESA) and the National Aeronautics and Space Administration (NASA) that aims to introduce AI-readiness standards and guidelines for space biology data, with ramifications for other biological data types. Manuscript in preparation.
+I am part of an international intiative led by scientists from the European Space Agency (ESA) and the National Aeronautics and Space Administration (NASA) that aims to introduce AI-readiness standards and guidelines for space biology data, with ramifications for other biological data types. The manuscript is currently available as a pre-print in [arXiv](https://arxiv.org/abs/2606.28856){.underline}.
 
-**Collaborators:** [NASA](https://www.nasa.gov){.underline}, [ESA](https://www.esa.int){.underline}
+**Collaborators:** [NASA](https://www.nasa.gov){.underline}, [ESA](https://www.esa.int){.underline} and many others
 
 :::
 

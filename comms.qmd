@@ -6,18 +6,30 @@ title: "Talks & Publications"
 
 - **Sanger Science Symposium (May 2025):** presented my rotation project on fine-tuning DNA language models for an existing genome engineering project. [[Read more about the project here]](projects.qmd#predicting-dna-function-when-grafted-across-species){.underline}
 
-- **Variant Effects Seminar Series (September 2026):** presented [evedesign: accessible biosequence design with a unified framework](https://www.biorxiv.org/content/10.64898/2026.04.10.717770v1) (bioRxiv, 2026). Now on [YouTube](https://www.youtube.com/watch?v=_HoKKRrNSjk&list=PLpuyKCtAQrkDuM4IGwcbsp7kIpGD1AOzS&index=2&pp=iAQB).
+- **Variant Effects Seminar Series (September 2026):** presented [evedesign: accessible biosequence design with a unified framework](https://www.biorxiv.org/content/10.64898/2026.04.10.717770v1) (bioRxiv, 2026). Now on [[YouTube]](https://www.youtube.com/watch?v=_HoKKRrNSjk&list=PLpuyKCtAQrkDuM4IGwcbsp7kIpGD1AOzS&index=2&pp=iAQB){.underline}
+
+- **Cell and Protein Engineering Tea Talk (September 2026):** presented [[evedesign]](https://www.biorxiv.org/content/10.64898/2026.04.10.717770v1){.underline} on a new seminar series at Harvard Medical School, organized by the Silver Lab.
 
 ## Posters
 
-- **AIxBio 2025 (June 2025):** presented my rotation project on fine-tuning DNA language models for an existing genome engineering project. [[Read more about the project here]](projects.qmd#predicting-dna-function-when-grafted-across-species){.underline}
+- **TechBio - BioIndustry Association (October 2026):** presented [[evedesign]](https://www.biorxiv.org/content/10.64898/2026.04.10.717770v1){.underline}.
+
+- **AIxBio @ CSHL (June 2025):** presented my rotation project on fine-tuning DNA language models for an existing genome engineering project. [[Read more about the project here]](projects.qmd#predicting-dna-function-when-grafted-across-species){.underline}
 
 - **CSHL AI in Biology Meeting (May 2026):** presented two posters: (a) [evedesign: accessible biosequence design with a unified framework](https://www.biorxiv.org/content/10.64898/2026.04.10.717770v1) [[poster](poster_evedesign_final.pdf){.underline}] and (b) advances on learning catalytic landscapes for enzyme engineering [[poster](poster_functional_landscape_3.pdf){.underline}].
 
 ## Publications
 
-- [Building AI-Ready Data Systems for Space Life Sciences, Aerospace Medicine, and Deep Space Exploration](https://arxiv.org/abs/2606.28856) (arXiv, 2026)
+### First-author
 
-- [MIMIQ: Fast mutual information calculation and significance testing for single-cell RNA sequencing analysis](https://www.biorxiv.org/content/10.64898/2026.04.10.717770v1) (bioRxiv, 2026)
+- **[Dual-graph deconvolution of enzyme fitness: an interpretable framework to identify and explain catalytic modulators](https://www.biorxiv.org/content/10.64898/2026.10.15.759402v1.abstract)** (bioRxiv, 2026)
 
-- [evedesign: accessible biosequence design with a unified framework](https://www.biorxiv.org/content/10.64898/2026.04.10.717770v1) (bioRxiv, 2026)
+### Others
+
+- **[Automated benchmarking with structured variant effect data](https://www.biorxiv.org/content/10.64898/2026.11.27.769673v1.abstract)** (bioRxiv, 2026)
+
+- **[evedesign: accessible biosequence design with a unified framework](https://www.biorxiv.org/content/10.64898/2026.04.10.717770v1)** (bioRxiv, 2026)
+
+- **[MIMIQ: Fast mutual information calculation and significance testing for single-cell RNA sequencing analysis](https://www.biorxiv.org/content/10.64898/2026.04.10.717770v1)** (bioRxiv, 2026)
+
+- **[Building AI-Ready Data Systems for Space Life Sciences, Aerospace Medicine, and Deep Space Exploration](https://arxiv.org/abs/2606.28856)** (arXiv, 2026)
